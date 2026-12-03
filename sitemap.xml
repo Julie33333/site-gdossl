@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://julie33333.github.io/site-gdossl/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://julie33333.github.io/site-gdossl/</loc>
+</url>
+<url>
+<loc>https://julie33333.github.io/site-gdossl/accueil/</loc>
+<lastmod>2026-12-03T17:39:09+01:00</lastmod>
+</url>
+<url>
+<loc>https://julie33333.github.io/site-gdossl/faq/</loc>
+<lastmod>2026-12-03T17:28:55+01:00</lastmod>
+<image:image>
+<image:loc>https://julie33333.github.io/site-gdossl/media/posts/5/synclinal-perche-de-la-foreet-de-saou-502473808.jpg</image:loc>
+<image:title><![CDATA[Photo du Synclinal de Saou]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://julie33333.github.io/site-gdossl/infos-pratiques/</loc>
+<lastmod>2026-12-03T17:29:13+01:00</lastmod>
+<image:image>
+<image:loc>https://julie33333.github.io/site-gdossl/media/posts/4/cretes-aeriennes-des-trois-becs-et-flirt-avec-les-sommets-2899301755-3.jpg</image:loc>
+<image:title><![CDATA[Photo dans un sentier du massif de Saou]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://julie33333.github.io/site-gdossl/le-projet/</loc>
+<lastmod>2026-12-03T17:20:26+01:00</lastmod>
+<image:image>
+<image:loc>https://julie33333.github.io/site-gdossl/media/posts/6/massif-des-3-becs-vallee-de-la-drome-207358227.jpg</image:loc>
+<image:title><![CDATA[Massif des 3 Becs]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://julie33333.github.io/site-gdossl/media/posts/6/foret-saou-randonnee-3-becs-297469755.jpg</image:loc>
+<image:title><![CDATA[Photo de nature et de forêt]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://julie33333.github.io/site-gdossl/les-parcours/</loc>
+<lastmod>2026-12-03T17:39:25+01:00</lastmod>
+<image:image>
+<image:loc>https://julie33333.github.io/site-gdossl/media/posts/2/52005750503-ac486050c1-k-1600x791-4048214097.jpg</image:loc>
+<image:title><![CDATA[Photo panoramique des montagnes du massif de Saou]]></image:title>
+</image:image>
+</url>
+</urlset>
